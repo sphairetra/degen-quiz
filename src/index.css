@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-family-mono: 'JetBrains Mono', monospace;
+  --color-base-blue: #0052FF;
+  --color-degen: #A36EFD;
+}
+
+:root {
+  font-family: 'JetBrains Mono', monospace;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.gradient-bg {
+  background: linear-gradient(-45deg, #0a0a0a, #1a0a2e, #0a1a2e, #0a0a0a);
+  background-size: 400% 400%;
+  animation: gradient-shift 15s ease infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(163, 110, 253, 0.3); }
+  50% { box-shadow: 0 0 40px rgba(163, 110, 253, 0.6); }
+}
+
+.glow-button {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
